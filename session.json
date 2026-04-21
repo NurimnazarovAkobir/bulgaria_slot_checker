@@ -1,0 +1,221 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "RcaV7JQ0PNPoFdp_nhpdIzwok60SXMLhWsml_ZDa_kE-1776803170-1.0.1.1-psGIaGrlDMDCXRPF7M6C1._77CbsPb_wDNx22KZPvKI5oxOv3CtZp_tRAeoCfNDSd9_EEI9M_gvOzZJckIwKLtrRZcV_7CsBmdHOQKAx3g4",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1776804975.125327,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "OptanonAlertBoxClosed",
+      "value": "2026-04-21T20:26:27.730Z",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1808339187,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.197393536.1776803188",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1811363430.413331,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1776803241608.323098410529694511",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1784579241,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.779561181.1776803242",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1784579241,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1776804142.048199,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "dtCookie",
+      "value": "-13$1J08SBDL3BUT8D8JNLFHQLV27N3PC2SC",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "rxVisitor",
+      "value": "1776803428785D7QHPQL659VKCK71FVQOHO1EKR4T1JM7",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "rxvt",
+      "value": "1776805228787|1776803428787",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dtPC",
+      "value": "-13$203428778_225h1vLJWRHCMLFPECMBKCEMPKOMAUCSRPFFHR-0",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OptanonConsent",
+      "value": "isGpcEnabled=0&datestamp=Wed+Apr+22+2026+01%3A30%3A30+GMT%2B0500+(Uzbekistan+Standard+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=81da979c-ad7c-408d-b8c4-faf43cae4104&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0003%3A1%2CC0002%3A1%2CC0004%3A1&intType=1&geolocation=UZ%3BTK&AwaitingReconsent=false",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1808339430,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "dLnpdYjFMAZdE7kJgHnYyr31beQI_iBSvsdqtErvD4M-1776803426427-0.0.1.1-604800000",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "3f87n6bBohwWv6xCjSGSOHJ38oRiA_tYgXs_F3sujZs-1776803439-1.2.1.1-g9ihF3iXs4oh..R0.7W7IP.XyjZSzPDoMhJV7Cet5C.5Y57CGSzM4f41g6IGVEXnIMICDI3Dht2ODBpK.jKHl_990iNTeVqzdo6YKOWnRIFOpgR8drs4WGTTsXPQ93vbT37ag0NqMbiZtFh3NW4lcBkDRFvX13RzvgGBpL_fzHVTlgsv5p.0XQe2I4Q_adKXT_gzCLVWOTOwBHsPDoFAgPbWzyPtKvOkI2Pn.8MxmYqL8IfQ4HX9Nn4izQMKScE8B1ndOxePh7NVZ35WFfeELxX1johVazGkRqNBuurhNqxzUC0CQ4fvaImCS0pT84poOe6zgSAct6RRsS3iIYLmv238LsvhC3rjbMtkliMyxEH1FGuquR8Vkw01616GchNLAno4WxdMkG7UmEJeUDSfWQczvjV6k8uMjDTgZ4KJhfM",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1808339443.65638,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lt_sn",
+      "value": "5550172c-3b79-4e7a-b64b-b2f89abd0072",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1776889846.939551,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_ga_Z8LKRKHHG4",
+      "value": "GS2.1.s1776803188$o1$g1$t1776803447$j43$l0$h0",
+      "domain": ".vfsglobal.com",
+      "path": "/",
+      "expires": 1811363447.68995,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://visa.vfsglobal.com",
+      "localStorage": [
+        {
+          "name": "ng2Idle.main.expiry",
+          "value": "1776804677674"
+        },
+        {
+          "name": "resource_group_data",
+          "value": "{\"countryname\":\"Uzbekistan\",\"country-code\":\"uzb\",\"country-laws\":\"the law of Uzbekistan\",\"onepager\":\"https://visa.vfsglobal.com/one-pager/bulgaria/uzbekistan/english/\",\"phone-label\":\"Contact us by phone:\",\"contactus.phonenumber\":\"+998712025514\",\"contactus.phonenumber1\":\"\",\"contactus.phonenumber2\":\"\",\"contactus.phonenumber-info\":\"(08:30 to 17:00 Monday to Friday)\",\"contactus.phonenumber-info3\":\"\",\"email-label\":\"Contact us by email:\",\"email-label-2\":\"\",\"contactus.emailaddress\":\"\",\"contactus.form-label\":\"Click here to Contact Us\",\"contactus.form\":\"https://vfsforms.mioot.com/forms/CFNC/\",\"contactus.emailaddres-2\":\"\",\"contactus.countryid\":\"299\",\"servicefee\":\"30 EUR\",\"paymentmode\":\"Cash / Card in local currency\",\"trackapplication.id\":\"shSA0YnE4pLF9Xzwon/x/AoKGAVyoVK/e8oAZk1pB9ed+n4cBnpujmSr+kOjjctvRHOZFYLZ7gX4rpBXB+IEYkmdCxDQIqGTxGkgCfLVpCw=\",\"book-appointment-link\":\"{{url-home}}login\",\"re-schedule-link\":\"{{url-home}}dashboard\",\"vfs.regionalcompany\":\"\",\"vfs-co\":\"\",\"vfs-co-add-On\":\"ff. 1b ground floor Yunusabad district,\",\"vfs-co-add-Tw\":\"88A Amir Temur street,\",\"vfs-co-add-Th\":\"Tashkent, 100084 Uzbekistan\",\"process-type\":\"visa\",\"vacmissiontitle\":\"Visa Application Centre\",\"attend-centre.chooseavisaapplicationcentre\":\"Choose a {{vacmissiontitle}}\",\"about-vfsg-buyservice-link\":\"additional-services\",\"embassy\":\"Embassy of Bulgaria\",\"embassy-url\":\"\",\"embassy-location\":\"{{ embassy }} in Uzbekistan\",\"rta-link\":\"\",\"ready-to-apply\":\"book-an-appointment\",\"start-your-application\":\"book-an-appointment\",\"av-vac-walkin\":\"\",\"last-updated-pp\":\"05 May 2020\",\"negotiable-instrument\":\"\",\"vacaddress.Tashkent\":\"ff. 1b ground floor Yunusabad district, 88A Amir Temur street, Tashkent, 100084 Uzbekistan\",\"cta-bs-link\":\"premium-services\",\"additionalservices.serviceprice\":\"Description\",\"additionalservices.officialamount\":\"(EURO)\",\"additionalservices.localamount\":\" (SAR) *Exclusive of VAT\",\"additionalservices\":{\"\":{\"official\":\"\",\"local\":\"\"}},\"name-of-vfs-entity\":\"VF Services Saudi Ltd\",\"pp-custom-missiongovernment\":\"The Embassy/Consulate General of Bulgaria\",\"process-your-personal-data-text\":\"this link\",\"process-your-personal-data-link\":\"https://www.mfa.bg/en/embassies/saudiarabia\",\"pb-url-form-filling\":\"https://visa.vfsglobal.com/sau/en/bgr/ff-info\",\"begin-cont\":\"\",\"visa-application-form-lbl\":\"download the visa application form\",\"visa-application-form-link\":\"https://assets.ctfassets.net/xxg4p8gt3sg6/66RGwvCjzw92inQadCbveF/52de2190c96ad05e5f1f1682e1d0aee0/Application-for-Schengen-Visa-March-2025.pdf\",\"contactus.feedbackid\":\"yfSdVxIm2oc0654/6/JMpw==\",\"clicktotalk\":\"Click to talk\",\"clicktotalklink\":\"https://webapp.weblinq.io/openwidget/?id=3bfdfcee-a579-4396-adba-518379bacfa0\",\"pb-url-tmi-new\":\"travel-insurance\",\"continue-tmi\":\"https://insurte.com/schengen-travel-insurance?aff=afvfxh4wg6274qxh38&cd=Uzbekistan&ca=Bulgaria\",\"external_javascript\":\"https://chat.vfsai.com/vfs-chatbot.js?country=uzb&mission=bgr&language=en\"}"
+        },
+        {
+          "name": "countrycode",
+          "value": "uzb"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1776803241702},\"expires\":1784579241702}}"
+        },
+        {
+          "name": "ng2Idle.main.idling",
+          "value": "false"
+        },
+        {
+          "name": "app_mission_language",
+          "value": "[{\"code\":\"en\",\"languagename\":\"English\"},{\"code\":\"ru\",\"languagename\":\"Russian\"},{\"code\":\"uz\",\"languagename\":\"Uzbek\"}]"
+        },
+        {
+          "name": "disable_vfs_logo",
+          "value": "false"
+        },
+        {
+          "name": "loginResponse",
+          "value": "\"Individual\""
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1776803241591"
+        },
+        {
+          "name": "app_language_code",
+          "value": "en"
+        },
+        {
+          "name": "app_culture_code",
+          "value": "en-US"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "tenent",
+          "value": "bgr"
+        },
+        {
+          "name": "captcha_configuration",
+          "value": "[\"login\",\"register\",\"registration\",\"forgot-password\",\"forgetpassword\",\"your-details\",\"applicants\",\"services\",\"mapvas\",\"review-pay\",\"schedule\"]"
+        },
+        {
+          "name": "usr_contact",
+          "value": "{\"contactNumber\":\"976543421\",\"dialCode\":\"998\",\"firstName\":\"\",\"lastName\":\"\",\"dateOfBirth\":\"\",\"passportNumber\":null}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+22.04 00:59:54  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:00:02  📋 Session topilmadi — manual login kerak
+22.04 01:00:02  🔐 Manual login oynasi ochilmoqda...
+22.04 01:00:29  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:00:29  📋 Session topilmadi — manual login kerak
+22.04 01:00:29  🔐 Manual login oynasi ochilmoqda...
+22.04 01:02:38  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:02:38  📋 Session topilmadi — manual login kerak
+22.04 01:02:38  🔐 Manual login oynasi ochilmoqda...
+22.04 01:02:53  Input topilmadi — o'zingiz kiriting
+22.04 01:02:53  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:05:53  ❌ 3 daqiqa ichida login bo'lmadi
+22.04 01:06:33  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:06:34  📋 Session topilmadi — manual login kerak
+22.04 01:06:34  🔐 Manual login oynasi ochilmoqda...
+22.04 01:06:42  Found 8 input elements:
+22.04 01:06:42  Input 0: type=checkbox, name=ot-group-id-C0003, id=ot-group-id-C0003
+22.04 01:06:42  Input 1: type=checkbox, name=ot-group-id-C0002, id=ot-group-id-C0002
+22.04 01:06:42  Input 2: type=checkbox, name=ot-group-id-C0004, id=ot-group-id-C0004
+22.04 01:06:42  Input 3: type=text, name=vendor-search-handler, id=vendor-search-handler
+22.04 01:06:42  Input 4: type=checkbox, name=None, id=select-all-hosts-groups-handler
+22.04 01:06:42  Input 5: type=checkbox, name=None, id=select-all-vendor-groups-handler
+22.04 01:06:42  Input 6: type=checkbox, name=None, id=select-all-vendor-leg-handler
+22.04 01:06:42  Input 7: type=checkbox, name=None, id=chkbox-id
+22.04 01:06:52  Email input topilmadi
+22.04 01:07:02  Parol input topilmadi
+22.04 01:07:02  Ba'zi inputlar topilmadi — o'zingiz kiriting
+22.04 01:07:02  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:10:51  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:10:52  📋 Session topilmadi — manual login kerak
+22.04 01:10:52  🔐 Manual login oynasi ochilmoqda...
+22.04 01:10:58  Found 0 input elements:
+22.04 01:11:08  Email input topilmadi
+22.04 01:11:18  Parol input topilmadi
+22.04 01:11:18  Ba'zi inputlar topilmadi — o'zingiz kiriting
+22.04 01:11:18  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:11:33  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:11:34  📋 Session topilmadi — manual login kerak
+22.04 01:11:34  🔐 Manual login oynasi ochilmoqda...
+22.04 01:11:42  Found 8 input elements:
+22.04 01:11:42  Input 0: type=checkbox, name=ot-group-id-C0003, id=ot-group-id-C0003
+22.04 01:11:42  Input 1: type=checkbox, name=ot-group-id-C0002, id=ot-group-id-C0002
+22.04 01:11:42  Input 2: type=checkbox, name=ot-group-id-C0004, id=ot-group-id-C0004
+22.04 01:11:42  Input 3: type=text, name=vendor-search-handler, id=vendor-search-handler
+22.04 01:11:42  Input 4: type=checkbox, name=None, id=select-all-hosts-groups-handler
+22.04 01:11:42  Input 5: type=checkbox, name=None, id=select-all-vendor-groups-handler
+22.04 01:11:42  Input 6: type=checkbox, name=None, id=select-all-vendor-leg-handler
+22.04 01:11:42  Input 7: type=checkbox, name=None, id=chkbox-id
+22.04 01:11:47  📝 Email kiritildi (input[id='email'])
+22.04 01:11:47  📝 Parol kiritildi (input[type='password'])
+22.04 01:11:47  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:11:47  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:14:46  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:14:47  📋 Session topilmadi — manual login kerak
+22.04 01:14:47  🔐 Manual login oynasi ochilmoqda...
+22.04 01:14:59  Found 0 input elements:
+22.04 01:15:06  📝 Email kiritildi (input[placeholder*='email'])
+22.04 01:15:07  📝 Parol kiritildi (input[type='password'])
+22.04 01:15:07  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:15:07  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:18:07  ❌ 3 daqiqa ichida login bo'lmadi
+22.04 01:18:10  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:18:13  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:18:13  
+─────────────────────────────────────────────
+22.04 01:18:13  #1 Tekshirish — 22.04.2026 01:18
+22.04 01:18:15  🔍 Bulgaria slot tekshirilmoqda → https://visa.vfsglobal.com/uzb/en/bgr/bgr/appointment
+22.04 01:18:23  ❌ Slot yo'q — Sahifa aniqlanmadi (debug screenshot saqlandi)
+22.04 01:18:23  💤 21 daqiqa kutilmoqda... (keyingi: ~01:18)
+22.04 01:22:03  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:22:04  📋 Session topilmadi — manual login kerak
+22.04 01:22:04  🔐 Manual login oynasi ochilmoqda...
+22.04 01:22:12  Found 0 input elements:
+22.04 01:22:40  📝 Email kiritildi (input[placeholder*='email'])
+22.04 01:22:48  📝 Parol kiritildi (input[type='password'])
+22.04 01:22:48  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:22:48  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:25:48  ❌ Login xatosi: Timeout 180000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/dashboard**" until 'load'
+============================================================
+22.04 01:25:51  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:25:52  Manual login muvaffaqiyatsiz — dastur to'xtatilmoqda
+22.04 01:26:12  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:26:12  📋 Session topilmadi — manual login kerak
+22.04 01:26:12  🔐 Manual login oynasi ochilmoqda...
+22.04 01:26:18  Found 0 input elements:
+22.04 01:26:31  📝 Email kiritildi (input[placeholder*='email'])
+22.04 01:26:33  📝 Parol kiritildi (input[type='password'])
+22.04 01:26:33  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:26:33  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:26:42  ❌ Login xatosi: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation to "**/dashboard**" until 'load'
+============================================================
+22.04 01:26:45  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:26:57  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:26:58  📋 Session topilmadi — manual login kerak
+22.04 01:26:58  🔐 Manual login oynasi ochilmoqda...
+22.04 01:27:04  Found 8 input elements:
+22.04 01:27:04  Input 0: type=checkbox, name=ot-group-id-C0003, id=ot-group-id-C0003
+22.04 01:27:04  Input 1: type=checkbox, name=ot-group-id-C0002, id=ot-group-id-C0002
+22.04 01:27:04  Input 2: type=checkbox, name=ot-group-id-C0004, id=ot-group-id-C0004
+22.04 01:27:04  Input 3: type=text, name=vendor-search-handler, id=vendor-search-handler
+22.04 01:27:04  Input 4: type=checkbox, name=None, id=select-all-hosts-groups-handler
+22.04 01:27:04  Input 5: type=checkbox, name=None, id=select-all-vendor-groups-handler
+22.04 01:27:04  Input 6: type=checkbox, name=None, id=select-all-vendor-leg-handler
+22.04 01:27:04  Input 7: type=checkbox, name=None, id=chkbox-id
+22.04 01:27:14  📝 Email kiritildi (input[id='email'])
+22.04 01:27:16  📝 Parol kiritildi (input[type='password'])
+22.04 01:27:16  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:27:16  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:27:21  ✅ Login muvaffaqiyatli!
+22.04 01:27:21  ❌ Login xatosi: name 'context' is not defined
+22.04 01:27:23  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:27:24  Manual login muvaffaqiyatli emas — dastur to'xtatilmoqda
+22.04 01:30:26  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:30:27  📋 Session topilmadi — manual login kerak
+22.04 01:30:27  🔐 Manual login oynasi ochilmoqda...
+22.04 01:30:32  Found 8 input elements:
+22.04 01:30:32  Input 0: type=checkbox, name=ot-group-id-C0003, id=ot-group-id-C0003
+22.04 01:30:32  Input 1: type=checkbox, name=ot-group-id-C0002, id=ot-group-id-C0002
+22.04 01:30:32  Input 2: type=checkbox, name=ot-group-id-C0004, id=ot-group-id-C0004
+22.04 01:30:32  Input 3: type=text, name=vendor-search-handler, id=vendor-search-handler
+22.04 01:30:32  Input 4: type=checkbox, name=None, id=select-all-hosts-groups-handler
+22.04 01:30:32  Input 5: type=checkbox, name=None, id=select-all-vendor-groups-handler
+22.04 01:30:32  Input 6: type=checkbox, name=None, id=select-all-vendor-leg-handler
+22.04 01:30:32  Input 7: type=checkbox, name=None, id=chkbox-id
+22.04 01:30:42  📝 Email kiritildi (input[id='email'])
+22.04 01:30:44  📝 Parol kiritildi (input[type='password'])
+22.04 01:30:44  📝 Email va parol kiritildi. CAPTCHA bo'lsa — o'zingiz yeching...
+22.04 01:30:44  ⏳ Login kutilmoqda (max 3 daqiqa)...
+22.04 01:30:47  ✅ Login muvaffaqiyatli!
+22.04 01:30:48  💾 Session saqlandi
+22.04 01:30:51  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:30:54  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:30:54  
+─────────────────────────────────────────────
+22.04 01:30:54  #1 Tekshirish — 22.04.2026 01:30
+22.04 01:30:55  🔍 Bulgaria slot tekshirilmoqda → https://visa.vfsglobal.com/uzb/en/bgr/bgr/appointment
+22.04 01:30:58  ❌ Slot yo'q — Sahifa aniqlanmadi (debug screenshot saqlandi)
+22.04 01:30:58  💤 19 daqiqa kutilmoqda... (keyingi: ~01:30)
+22.04 01:34:10  🤖 Bulgaria VFS Bot ishga tushdi
+22.04 01:34:14  ✅ Session yuklandi
+22.04 01:34:17  HTTP Request: POST https://api.telegram.org/bot8656936400:AAFU5yI96Y3Y5aH2Po5u4XRIEMtcfUtehCM/sendMessage "HTTP/1.1 200 OK"
+22.04 01:34:17  
+─────────────────────────────────────────────
+22.04 01:34:17  #1 Tekshirish — 22.04.2026 01:34
+22.04 01:34:20  🔍 Bulgaria slot tekshirilmoqda → https://visa.vfsglobal.com/uzb/en/bgr/bgr/appointment
+22.04 01:34:23  ❌ Slot yo'q — Sahifa aniqlanmadi (debug screenshot saqlandi)
+22.04 01:34:23  💤 18 daqiqa kutilmoqda... (keyingi: ~01:34)
